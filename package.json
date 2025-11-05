@@ -1,0 +1,22 @@
+{
+  "name": "krx-scraper",
+  "version": "1.0.0",
+  "description": "KRX 지수 구성종목 데이터 수집 도구",
+  "main": "scrape_krx_constituents.js",
+  "scripts": {
+    "start": "node scrape_krx_constituents.js"
+  },
+  "keywords": [
+    "krx",
+    "scraper",
+    "stock",
+    "data"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "puppeteer": "^24.28.0"
+  }
+}
+

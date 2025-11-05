@@ -1,0 +1,28 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="numba-scipy" />
+          <option value="concurrent-futures" />
+          <option value="multiprocessing-logging" />
+          <option value="nltk" />
+          <option value="konlpy" />
+          <option value="openpyxl" />
+          <option value="numba" />
+          <option value="tqdm" />
+          <option value="torch" />
+          <option value="easyocr" />
+          <option value="JPype1" />
+          <option value="lxml" />
+          <option value="click" />
+          <option value="colorama" />
+          <option value="et-xmlfile" />
+          <option value="llvmlite" />
+          <option value="pandas" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
